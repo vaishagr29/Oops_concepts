@@ -1,0 +1,15 @@
+What is encapsulation, and how does Python achieve it?
+Encapsulation is an OOP principle that restricts direct access to an object's internal data and exposes it only though 
+controlled interfaces.
+It helps protect internal state of an object and ensures data integrity.
+In Python, Encapsulation is achieved using naming conventions :
+Single underscore _var: Indicates a protected attribute (by convention, should not be accesed outside the class)
+Double underscore __var: Makes an attribute private using name mangling, Which makes it harder to access from outside 
+the class.
+
+class Example:
+    def __init__(self):
+        self.__private_var = 42
+        
+
+

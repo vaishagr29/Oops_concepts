@@ -1,0 +1,6 @@
+What is the difference between composition and inheritance?
+
+composition and inheritance are two fundamental object-oriented programming (OOP) techniques for creating relationships between classes. The main difference between inheritance and composition is that:
+
+inheritance is when a class derives from another class and automatically gets its behavior. It represents an "is-a relationship . For exxample , a Car class inheriting from a Vehicle class.
+composition is when a class contains objects of other classes and uses them to achieve functionality. It represents a "has-a" relationship . For example, a Car class having an Engine object.

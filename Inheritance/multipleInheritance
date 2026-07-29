@@ -1,0 +1,20 @@
+'''
+Multiple Inheritance allows a subclass to inherit features from multiple parent classes,
+making it more versatile and capable of combining behaviors from different sources.
+
+'''
+
+# class ChildClass(ParentClass1, ParentClass2, ...):
+#     # Class body
+
+'''
+What is the diamond problem in multiple inheritance? How does Python handle it?
+
+The Daimond Problem in multiple inheritance is a classic issue that arises when a class inherits from two classes that both inherit from a common ancestor. The problem occurs because, 
+in such scenario, it's unclear which version of the inherited method should be invoked when the method is called on the subclass.
+
+
+'''
+
+
+

@@ -1,0 +1,7 @@
+In languages like java and cpp , method overloading allows multiple methods with the same name but different parameters.
+Python does not support true method overloading . If you define two methods with the same name, the latest one will 
+overwrite the previous definition.
+
+However, Python provides similar flexibility using default arguments or variable-length arguments like *args and **kwargs
+to handle variable numbers of arguments in a single method.
+

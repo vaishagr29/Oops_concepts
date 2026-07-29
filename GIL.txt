@@ -1,0 +1,9 @@
+what is global Interpreter Lock (GIL) and its impact on python OOP?
+
+The Global Interpreter Lock (GIL) is a Mutex that allows only one thread to execute Python 
+bytecode at a time, even on multi-core systems.
+
+Its impact:
+For CPU-bound tasks, multithreading is limited by the GIL, so performance gains are minimal.
+For I/O-bound tasks (like file Handling, networking databases), threads still help because 
+the GIL is released during I/O operations.

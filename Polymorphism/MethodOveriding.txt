@@ -1,0 +1,29 @@
+9. What is method overriding in Python?
+Method overriding allows a subclass to provide a specific implementation of a method 
+that is already defined in its superclass. 
+This means that the subclass can "override" the behavior of the method inherited from the parent class, 
+providing a different version that is more suitable for the subclass.
+
+class Parent:
+    def show(self):
+        print("Parent")
+        
+class Child(Parent):
+    def show(self):   # Method overriding
+        print("Child")
+
+What is Polymorphism In python?
+Polymorphism Allows objects to be treated as instances of their parent class, enabling different inplementation for the same interface
+it enables a single function, Method, or operator to work with different types of objects in a way that is determined 
+at runtime , allowing code to be more flexible and reusable.
+
+class Bird:
+   # Method to make a sound for the Bird class
+    def speak(self):
+        print("Chirp")
+        
+class Dog:
+  # Method to make a sound for the Dog class
+    def speak(self):
+        print("Bark")
+

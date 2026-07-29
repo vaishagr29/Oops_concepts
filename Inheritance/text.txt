@@ -1,0 +1,17 @@
+What is inheritance in Python
+
+Inheritance allows a class to inherit attributes and methods from another class.
+Inheritance enables the child class to inherit the properties (attributes) and behaviors (methods) of the parent class,
+and it can also define its own additional attributes and methods or override existing ones.
+
+methods-functions-behaviors (Same Same hai Bss humko Confuse karna Hai)
+attributes-variables-properties (Same Same hai Bss humko Confuse karna Hai)
+
+# Define the Parent class (base class)
+class Parent:
+    pass
+
+# Define the Child class that inherits from Parent class
+class Child(Parent):
+    pass
+    
